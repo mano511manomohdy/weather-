@@ -1,0 +1,5 @@
+- Fix type casting in Current.fromJson for isDay and rain to handle int/double ✓
+- Fix type casting in HomeModel.fromJson for elevation to handle num ✓
+- Add try-catch in Current.fromJson and HomeModel.fromJson ✓
+- Checked other models; they use List<num> or List<int> which are more flexible ✓
+- Test the app to ensure parsing works ✓
